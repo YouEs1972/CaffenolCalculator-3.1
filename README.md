@@ -27,6 +27,8 @@ Hinweis:
 Das ist rein privates Projekt, jegliche Schäden an Software oder Hardware wird ausgeschlossen!
 Wenn sie sicher gehen wollen, werfen sie einen Blick in den Quellcode.
 
+Wenn ihr mich unterstützen wollt: -> [![Spenden](https://www.paypalobjects.com/de_DE/DE/i/btn/btn_donateCC_LG.gif)](https://paypal.me/YouEs)
+
 ## Urheberrechtshinweis
 Copyright (c) 2026 Uwe Schürmann. Alle Rechte vorbehalten.
 Die Vervielfältigung, Verbreitung oder Nutzung dieses Codes in jeglicher Form (auch in Teilen) ist ohne ausdrückliche schriftliche Genehmigung des Urhebers untersagt.
