@@ -1,3 +1,5 @@
+Passend Dazu der  -> [Caffenol Processor](https://github.com/YouEs1972/Caffenol-Processor)
+
 <img width="449" height="663" alt="Bildschirmfoto 2026-08-12 um 17 38 12" src="https://github.com/user-attachments/assets/2a009f50-c2c0-439f-9601-b50c9214504a" />
 
 Das Programm ist zur Vereinfachung für die Erstellung von Caffenol für die Entwicklung von S/W-Filmen gedacht.
