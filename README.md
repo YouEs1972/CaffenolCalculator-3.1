@@ -1,4 +1,4 @@
-Passend Dazu der  -> [Caffenol Processor](https://github.com/YouEs1972/Caffenol-Processor)
+rtriebPassend Dazu der  -> [Caffenol Processor](https://github.com/YouEs1972/Caffenol-Processor)
 
 <img width="449" height="663" alt="Bildschirmfoto 2026-08-12 um 17 38 12" src="https://github.com/user-attachments/assets/2a009f50-c2c0-439f-9601-b50c9214504a" />
 
@@ -33,4 +33,4 @@ Wenn ihr mich unterstützen wollt: -> [![Spenden](https://www.paypalobjects.com/
 
 ## Urheberrechtshinweis
 Copyright (c) 2026 Uwe Schürmann. Alle Rechte vorbehalten.
-Die Vervielfältigung, Verbreitung oder Nutzung dieses Codes in jeglicher Form (auch in Teilen) ist ohne ausdrückliche schriftliche Genehmigung des Urhebers untersagt.
+
